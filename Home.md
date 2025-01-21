@@ -2,6 +2,7 @@
 
 Welcome to the SoftStacker documentation! This Wiki contains comprehensive information about the project, its features, and how to use them.
 
+(some of these might not exist since I am busy with other things sorry)
 ## Quick Navigation
 
 - [Getting Started](Getting-Started)
