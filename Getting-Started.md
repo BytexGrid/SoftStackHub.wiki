@@ -72,7 +72,7 @@ This guide will help you set up SoftStacker for local development and understand
 ### Using Templates
 1. Browse to a template you want to use
 2. Review the included applications
-3. Click "Install" to get package manager commands
+3. Check "Installation" to get package manager commands
 4. Follow the installation instructions
 
 ## Next Steps
