@@ -6,10 +6,8 @@ Welcome to the SoftStacker documentation! This Wiki contains comprehensive infor
 
 - [Getting Started](Getting-Started)
 - [User Guide](User-Guide)
-- [Developer Guide](Developer-Guide)
 - [API Documentation](API-Documentation)
 - [Contributing Guide](Contributing-Guide)
-- [Deployment Guide](Deployment-Guide)
 
 ## Core Concepts
 
